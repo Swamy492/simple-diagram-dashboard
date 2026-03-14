@@ -1,38 +1,75 @@
-.App {
-  text-align: center;
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f4f6f9;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1{
+  text-align:center;
+  margin:20px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.dashboard-container{
+  display:flex;
+  gap:20px;
+  padding:20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.viewer{
+  flex:3;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
 }
 
-.App-link {
-  color: #61dafb;
+.sidebar{
+  flex:1;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.upload-box{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.controls{
+  display:flex;
+  gap:10px;
+  margin-bottom:10px;
+}
+
+button{
+  padding:8px 14px;
+  border:none;
+  background:#007bff;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#0056b3;
+}
+
+.diagram-container{
+  border:1px solid #ddd;
+  height:400px;
+  overflow:auto;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.component-item{
+  padding:10px;
+  border-bottom:1px solid #eee;
+  cursor:pointer;
+}
+
+.component-item:hover{
+  background:#f0f0f0;
 }
